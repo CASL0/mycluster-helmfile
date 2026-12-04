@@ -1,0 +1,26 @@
+---
+helmDefaults:
+  createNamespace: true
+  wait: true
+  timeout: 300
+  rollbackOnFailure: true
+
+---
+repositories:
+  - name: fluent
+    url: https://fluent.github.io/helm-charts
+
+---
+environments:
+  default:
+    kubeContext: kubernetes-admin-cluster.local@cluster.local
+
+---
+releases:
+  - name: fluent-bit
+    namespace: logging
+    chart: fluent/fluent-bit
+    version: 0.59.0
+    values:
+      - "./values/fluent-bit.yaml"
+      - "./environments/{{ .Environment.Name }}/fluent-bit.yaml"
