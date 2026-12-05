@@ -3,5 +3,8 @@ dependencies:
   - name: fluent-bit
     repository: https://fluent.github.io/helm-charts
     version: 0.59.0
-digest: sha256:41858531208c92ff0d8bf7f703656bfc00b020eedec3c0f1a83a93f4e47e7f6e
-generated: "2026-12-05T01:58:41.8225983+09:00"
+  - name: kube-prometheus-stack
+    repository: https://prometheus-community.github.io/helm-charts
+    version: 94.5.0
+digest: sha256:a26165fdeaac586e7bc368a7862d776c4e981358fdc4bb240e75c9881385840b
+generated: "2026-12-05T12:12:29.2091965+09:00"
