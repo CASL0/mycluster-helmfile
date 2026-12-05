@@ -1,0 +1,21 @@
+---
+name: Lint
+on:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  helmfile-lint:
+    name: Helmfile Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Run helmfile lint
+        uses: helmfile/helmfile-action@v2.4.9
+        with:
+          helmfile-args: lint
+          helmfile-version: v1.8.6
