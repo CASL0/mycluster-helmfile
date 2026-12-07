@@ -5,7 +5,7 @@ default_install_hook_types:
 
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c  # v6.0.0
+    rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c  # frozen: v6.0.0
     hooks:
       - id: check-json
       - id: check-yaml
@@ -15,10 +15,10 @@ repos:
       - id: trailing-whitespace
       - id: check-merge-conflict
   - repo: https://github.com/compilerla/conventional-pre-commit
-    rev: 33b50eb042bee26eac0ee96ad84aa9c1b4dccdd8  # v4.5.0
+    rev: 81d3af62ea96a1f69f0cfa8745f253d3c4740896  # frozen: v4.5.0
     hooks:
       - id: conventional-pre-commit
   - repo: https://github.com/owenlamont/ryl-pre-commit
-    rev: 912c178098b5f856c8e81ec2a5b6e3fdcf240a27  # v0.30.0
+    rev: 912c178098b5f856c8e81ec2a5b6e3fdcf240a27  # frozen: v0.30.0
     hooks:
       - id: ryl-format
