@@ -27,12 +27,10 @@ templates:
 defaultInherit: default
 
 ---
-releases:
-  - name: fluent-bit
-    namespace: logging
-    chart: fluent/fluent-bit
-    version: 0.59.0
-  - name: kube-prometheus-stack
-    namespace: monitoring
-    chart: prometheus-community/kube-prometheus-stack
-    version: 94.5.0
+helmfiles:
+- path: "./*/helmfile.yaml.gotmpl"
+  inherits:
+    - helmDefaults
+    - repositories
+    - environments
+    - templates
